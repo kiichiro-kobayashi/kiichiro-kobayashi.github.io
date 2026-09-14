@@ -222,7 +222,7 @@ cite{ font-style:italic; }
   transition:transform .28s ease,opacity .28s ease;
 }
 .exhibition-dm__item figcaption{
-  margin-top:7px;
+  margin:0 0 7px;
   color:var(--muted);
   font-size:12px;
 }
