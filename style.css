@@ -179,6 +179,7 @@ cite{ font-style:italic; }
 .exhibition-details{ max-width:62ch; }
 .exhibition-details p{ margin:0 0 12px; }
 .exhibition-date{ font-size:18px; font-weight:700; letter-spacing:.02em; }
+.exhibition-attendance-note{ color:var(--muted); font-size:12px; }
 .text-link{ display:inline-flex; align-items:center; gap:7px; color:var(--accent); }
 
 .exhibition-dm{
@@ -216,8 +217,7 @@ cite{ font-style:italic; }
 .exhibition-dm__link img{
   display:block;
   width:100%;
-  aspect-ratio:3 / 2;
-  object-fit:contain;
+  height:auto;
   background:#fff;
   transition:transform .28s ease,opacity .28s ease;
 }
