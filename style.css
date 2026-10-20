@@ -342,3 +342,15 @@ cite{ font-style:italic; }
   html{ scroll-behavior:auto; }
   *,*::before,*::after{ scroll-behavior:auto !important; transition:none !important; animation:none !important; }
 }
+
+/* Exhibition listings */
+.exhibitions-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.exhibitions-entry{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:rgba(255,255,255,.035)}
+.exhibitions-entry h3,.exhibitions-recent h3{margin:0 0 8px;font-size:19px;line-height:1.5}
+.exhibitions-entry p{margin:0 0 8px}
+.exhibitions-entry__date{font-weight:700;letter-spacing:.025em}
+.exhibitions-entry__note{font-size:12px;color:var(--muted)}
+.exhibitions-entry--future{grid-column:1/-1;background:transparent}
+.exhibitions-recent{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.exhibitions-recent p{margin:0 0 7px;color:var(--muted);font-size:13px}
+@media(max-width:620px){.exhibitions-list{grid-template-columns:1fr}.exhibitions-entry--future{grid-column:auto}}
