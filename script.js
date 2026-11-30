@@ -68,7 +68,7 @@
 /* Navigation highlight */
 (function () {
   var navLinks = document.querySelectorAll(".nav-link");
-  var ids = ["about", "works", "cv", "contact"];
+  var ids = ["exhibitions", "about", "works", "cv", "contact"];
   var sections = [];
   var ticking = false;
   var i;
@@ -94,7 +94,7 @@
   function updateActive() {
   var rootStyles = window.getComputedStyle(document.documentElement);
   var cssOffset = parseFloat(rootStyles.getPropertyValue("--header-offset"));
-  var line = isNaN(cssOffset) ? getHeaderHeight() + 36 : cssOffset + 1;
+  var line = isNaN(cssOffset) ? getHeaderHeight() + 36 : cssOffset + 3;
   var activeId = "";
   var j;
 
